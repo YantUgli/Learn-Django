@@ -8,4 +8,6 @@ class Tour(models.Model):
     number_of_nights = models.IntegerField()
     price = models.IntegerField()
 
-
+    # this string represntations (special method from python)
+    def __str__(self):
+        return f"id:{self.id} → {self.origin_country} → {self.destination_country} | {self.number_of_nights} malam | Rp {self.price:,}"

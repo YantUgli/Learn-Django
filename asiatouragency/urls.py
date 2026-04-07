@@ -1,6 +1,7 @@
 from django.urls import path
-from . import views
+from .views import index, indexDjango
 
 urlpatterns = [
-    path('', views.index)
+    path('', index, name="index"),
+    path('django', indexDjango, name="indexDjango")
 ]

@@ -1,0 +1,20 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>django is awesome</title>
+    <link rel="stylesheet" href="{% static "styles/styles.css" %}">
+</head>
+<body>
+    <h1>
+        welcome to django
+    </h1>
+    <p>
+        ini adalah web yang menggunakan django
+    </p>
+    <img src="{% static "images/logo.png" %}" alt="django logo">
+    <script src="{% static "js/script.js" %}"></script>
+  </body>
+</html>
