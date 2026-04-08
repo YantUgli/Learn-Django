@@ -40,7 +40,9 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     # 'asiatouragency' ini bisa
-    'asiatouragency.apps.AsiatouragencyConfig'# this the proper one
+    'asiatouragency.apps.AsiatouragencyConfig', # this the proper one
+    'form_app.apps.FormAppConfig',
+    'authApp'
 ]
 
 MIDDLEWARE = [
@@ -125,3 +127,5 @@ MEDIA_URL = 'images/'
 STATICFILES_DIRS = (
     os.path.join(BASE_DIR, 'static'),
 )
+
+LOGIN_REDIRECT_URL = 'home'

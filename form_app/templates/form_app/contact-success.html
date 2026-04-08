@@ -1,0 +1,20 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success Page</title>
+    <link rel="stylesheet" href="{% static "form_app/styles/styles.css" %}">
+</head>
+<body>
+    <div class="success-message">
+        <h1>Success!</h1>
+        <p>
+            Your contact message has been successfullty sent. we'll be in touch soon
+        </p>
+        <a href="{% url "home" %}">back to home</a>
+    </div>
+</body>
+</html>

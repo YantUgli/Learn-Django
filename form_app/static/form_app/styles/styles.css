@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  overflow: hidden;
+  text-align: center;
+}
+
+button {
+  background-color: #4a90e2;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: #4a90e2;
+}
+
+img {
+  width: 300px;
+}
+
+/* Form Styling */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #0000;
+  padding: 20px;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0 20px;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Succses Styling */
+.success-message {
+  max-width: 400px;
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px #0000;
+  padding: 20px;
+}
+
+.success-message p {
+  margin: 20px 0;
+}

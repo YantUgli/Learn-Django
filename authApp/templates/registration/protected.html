@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protected</title>
+    <link rel="stylesheet" href="{% static "authApp/styles/styles.css" %}">
+</head>
+<body>
+    <div class="container">
+        <h2>Protected Page</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia atque ad magni ducimus libero soluta, nemo, aut inventore numquam delectus accusantium nulla, id rem cum reprehenderit perferendis aliquam! Molestiae aperiam provident inventore! Ducimus adipisci nisi distinctio iure magnam ullam quidem dicta assumenda ab? Magni reprehenderit distinctio eum eveniet perspiciatis, unde nulla. Voluptas quis corporis distinctio assumenda blanditiis molestiae, et quia fugiat earum perspiciatis ipsam! Cupiditate deserunt necessitatibus quibusdam illum vitae tenetur, unde perspiciatis corporis fugiat quia temporibus natus facilis autem voluptatibus nobis! Assumenda, harum corporis vitae, eaque magni natus optio laborum veritatis aut cumque perferendis quam reprehenderit beatae earum numquam.</p>
+        <a href="{% url "home" %}">back to home page</a>
+    </div>
+</body>
+</html>
